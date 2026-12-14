@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+aclImdb/
+glove.6B.*
+*.zip
+*.tar.gz
+*.h5
+*.keras
+*.log
